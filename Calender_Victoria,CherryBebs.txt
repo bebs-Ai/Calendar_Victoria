@@ -1,0 +1,1 @@
+As a busy student, I want AI to intelligently suggest the best time and reminders for my calendar events, so that I can avoid schedule conflicts, remember important tasks, and manage my time more effectively.
